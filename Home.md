@@ -1,3 +1,5 @@
+# Deep.BI Patched Apache Druid Releases
+
 ## Overview
 Deep.BI provides extended support for Apache Druid by maintaining patched releases. These patched versions include security patches, critical bug fixes, and improvements. All patches are designed to be fully compatible with the corresponding upstream Apache Druid release. No functionality is removed or broken.
 
