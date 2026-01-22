@@ -37,7 +37,7 @@ Patched releases are **drop-in replacements** for the matching Apache Druid vers
 | 30.0                 | [30.0.1-patch6](https://github.com/deep-bi/druid/releases/tag/v30.0.1-patch6)  |
 | 31.0                 | [31.0.2-patch6](https://github.com/deep-bi/druid/releases/tag/v31.0.2-patch6)  |
 | 32.0                 | [32.0.1-patch5](https://github.com/deep-bi/druid/releases/tag/v32.0.1-patch5)  |
-| 33.0                 | [33.0.0-deepbi2](https://github.com/deep-bi/druid/releases/tag/v33.0.0-deepbi2)|
-| 34.0                 | [34.0.0-deepbi2](https://github.com/deep-bi/druid/releases/tag/v34.0.0-deepbi2)|
+| 33.0                 | [33.0.0-deepbi3](https://github.com/deep-bi/druid/releases/tag/v33.0.0-deepbi3)|
+| 34.0                 | [34.0.0-deepbi3](https://github.com/deep-bi/druid/releases/tag/v34.0.0-deepbi3)|
 | 35.0                 | [35.0.0-deepbi1](https://github.com/deep-bi/druid/releases/tag/v35.0.0-deepbi1)|
 | 36.0                 | Contact [druid@deep.bi](mailto:druid@deep.bi) for availability                 |
