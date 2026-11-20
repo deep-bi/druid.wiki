@@ -3,7 +3,8 @@
 ## Overview
 Deep.BI provides extended support for Apache Druid by maintaining patched releases. These patched versions include security patches, critical bug fixes, and improvements. All patches are designed to be fully compatible with the corresponding upstream Apache Druid release. No functionality is removed or broken.
 
-Releases are published here: [Deep.BI Druid Releases on GitHub](https://github.com/deep-bi/druid/releases)
+- Releases: [Deep.BI Druid Releases on GitHub](https://github.com/deep-bi/druid/releases)
+- Docker images: [deepbi/druid on Docker Hub](https://hub.docker.com/r/deepbi/druid)
 
 
 ## Versioning and Compatibility
@@ -13,6 +14,12 @@ Each new patched release in a given line is cumulative, meaning that the **lates
 
 Patched releases contain security updates, critical bug fixes, and stability or performance improvements that preserve API and query compatibility. They do not introduce experimental features, breaking changes, or modifications to user-facing functionality.
 This ensures that upgrading to a patched release does not require application-level changes.
+
+
+## Release Assets
+Each release on GitHub includes the Druid distribution, `apache-druid-<version>-bin.tar.gz`, with a `.sha512` checksum. Where available, `apache-druid-<version>-contrib-extensions.tar.gz` adds community extensions that are not part of the distribution. Extract it over the distribution and add the extensions you need to `druid.extensions.loadList`.
+
+Docker images are on [Docker Hub](https://hub.docker.com/r/deepbi/druid) as `deepbi/druid:<version>` for `linux/amd64`. They include the contrib extensions and can be used in place of the official `apache/druid` image of the same Druid version. Tags like `38.0-latest` follow the newest release of a line, and `latest` the newest release overall.
 
 
 ## Support and Maintenance
